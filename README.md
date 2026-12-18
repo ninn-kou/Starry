@@ -1,5 +1,10 @@
 ## Starry
 
+> [!WARNING]
+> ***Obsolete repository.* Last updated in early 2024. GitHub now offers a built-in Lists feature for organizing starred repositories.**
+
+---
+
 😆 *What is your favourite Repository on GitHub?*
 
 Here is a list to help you find some interesting, significant and maybe *cute* projects.
